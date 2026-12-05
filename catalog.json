@@ -6,7 +6,10 @@
       "ref": "main",
       "ids": [
         "example.strength-capacity",
-        "tools.path-grid-viewer"
+        "tools.path-grid-viewer",
+        "tools.actor-inspector",
+        "tools.script-activity",
+        "example.spell-discount"
       ]
     }
   ]

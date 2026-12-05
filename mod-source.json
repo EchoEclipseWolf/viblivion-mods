@@ -41,6 +41,64 @@
         }
       },
       "banner": "art/grid-banner.png"
+    },
+    {
+      "id": "tools.actor-inspector",
+      "name": "Actor Inspector",
+      "version": "1.0",
+      "author": "Viblivion",
+      "category": "Utility",
+      "summary": "Show level, current resources and running AI package above NPCs and creatures.",
+      "description": "Show level, current resources and running AI package above NPCs and creatures.\n\nAlt+F10 shows or hides the inspector. Rebind the shortcut in F11.",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "files": {
+        "windows-x64": {
+          "tag": "native-mods-1.0",
+          "asset": "actor-inspector-1.0-windows-x64.zip",
+          "bytes": 6511,
+          "sha256": "149eca21bbcb24afdff27914491884ee75cdc21c8dff64c62e0804003c81c931"
+        }
+      }
+    },
+    {
+      "id": "tools.script-activity",
+      "name": "Script Activity",
+      "version": "1.0",
+      "author": "Viblivion",
+      "category": "Utility",
+      "summary": "Rank active scripts and mod callbacks by calls or execution time per second.",
+      "description": "Rank active scripts and mod callbacks by calls or execution time per second.\n\nF10 shows or hides the profiler. Ctrl+F10 switches between time and calls per second. Shift+F10 advances a page.",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "files": {
+        "windows-x64": {
+          "tag": "native-mods-1.0",
+          "asset": "script-activity-1.0-windows-x64.zip",
+          "bytes": 12214,
+          "sha256": "cb223c93a00ec520562a5d09186ecc7b63f81f3190338b7fc1a5f4c84f937b4e"
+        }
+      }
+    },
+    {
+      "id": "example.spell-discount",
+      "name": "Spell Magicka Discount",
+      "version": "1.0",
+      "author": "Viblivion",
+      "category": "Gameplay",
+      "summary": "Reduce the magicka needed to cast your spells. Adjust the discount from full cost to free casting.",
+      "description": "Reduce the magicka needed to cast your spells. Adjust the discount from full cost to free casting.\n\nPlayer spells cost 50% less magicka by default. Adjust the discount or turn it off in F11.",
+      "published": "2026-12-05",
+      "updated": "2026-12-05",
+      "icon": "art/spell-discount.png",
+      "files": {
+        "windows-x64": {
+          "tag": "native-mods-1.0",
+          "asset": "spell-discount-1.0-windows-x64.zip",
+          "bytes": 6675,
+          "sha256": "52292c6cf744c3d9e386a33f96a603a9cb5f1263d100968b01d182ef5e434888"
+        }
+      }
     }
   ]
 }
