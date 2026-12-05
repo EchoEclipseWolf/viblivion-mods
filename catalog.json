@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "repo": "EchoEclipseWolf/viblivion-mods",
+      "ref": "main",
+      "ids": [
+        "example.strength-capacity",
+        "tools.path-grid-viewer"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "mods": [
+    {
+      "id": "example.strength-capacity",
+      "name": "Strength Carry Capacity",
+      "version": "1.0",
+      "author": "Viblivion",
+      "summary": "Multiply the carry capacity you gain from Strength. Feather and Burden retain their usual effects.",
+      "description": "Multiply the carry capacity you gain from Strength. Feather and Burden retain their usual effects.\n\nOpen the Mods tab and choose Strength Carry Capacity to adjust the multiplier. The default is 10×.",
+      "updated": "2026-12-05",
+      "published": "2026-12-05",
+      "category": "Gameplay",
+      "files": {
+        "any": {
+          "tag": "browser-stable",
+          "asset": "strength-capacity-1.0.zip",
+          "bytes": 2184,
+          "sha256": "0394e5316adad85d0d5d83e6fd68560eb7d05a6d4e12e12bc73f40f30af73ebf"
+        }
+      },
+      "icon": "art/strength.png",
+      "banner": "art/strength-banner.png"
+    },
+    {
+      "id": "tools.path-grid-viewer",
+      "name": "Path Grid Viewer",
+      "version": "1.1",
+      "author": "Viblivion",
+      "summary": "Show loaded path points and their connections. Blue marks preferred routes.",
+      "description": "Show loaded path points and their connections. Blue marks preferred routes.",
+      "updated": "2026-12-05",
+      "published": "2026-12-05",
+      "category": "Utility",
+      "files": {
+        "any": {
+          "tag": "browser-stable",
+          "asset": "path-grid-viewer-1.1.zip",
+          "bytes": 1475,
+          "sha256": "e21ec35ece124fb4e3299ac29c236c0eb75b3da210c99a6233c01a1fa1057ace"
+        }
+      },
+      "banner": "art/grid-banner.png"
+    }
+  ]
+}
