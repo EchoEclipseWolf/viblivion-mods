@@ -45,58 +45,58 @@
     {
       "id": "tools.actor-inspector",
       "name": "Actor Inspector",
-      "version": "1.0",
+      "version": "1.1",
       "author": "Viblivion",
       "category": "Utility",
       "summary": "Show level, current resources and running AI package above NPCs and creatures.",
       "description": "Show level, current resources and running AI package above NPCs and creatures.\n\nAlt+F10 shows or hides the inspector. Rebind the shortcut in F11.",
       "published": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-08",
       "files": {
-        "windows-x64": {
-          "tag": "native-mods-1.0",
-          "asset": "actor-inspector-1.0-windows-x64.zip",
-          "bytes": 6511,
-          "sha256": "149eca21bbcb24afdff27914491884ee75cdc21c8dff64c62e0804003c81c931"
+        "any": {
+          "tag": "luau-mods-1.1",
+          "asset": "actor-inspector-1.1.zip",
+          "bytes": 1383,
+          "sha256": "1816364680e5095a2d0a19dc05d655df15aa1d5d314d62a59e3e90c91d4c6f55"
         }
       }
     },
     {
       "id": "tools.script-activity",
       "name": "Script Activity",
-      "version": "1.0",
+      "version": "1.1",
       "author": "Viblivion",
       "category": "Utility",
       "summary": "Rank active scripts and mod callbacks by calls or execution time per second.",
       "description": "Rank active scripts and mod callbacks by calls or execution time per second.\n\nF10 shows or hides the profiler. Ctrl+F10 switches between time and calls per second. Shift+F10 advances a page.",
       "published": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-08",
       "files": {
-        "windows-x64": {
-          "tag": "native-mods-1.0",
-          "asset": "script-activity-1.0-windows-x64.zip",
-          "bytes": 12214,
-          "sha256": "cb223c93a00ec520562a5d09186ecc7b63f81f3190338b7fc1a5f4c84f937b4e"
+        "any": {
+          "tag": "luau-mods-1.1",
+          "asset": "script-activity-1.1.zip",
+          "bytes": 1605,
+          "sha256": "9f1fa9b70f53d74e36721c3957bfc694e1442516588534d6336eb4e2522b2bcf"
         }
       }
     },
     {
       "id": "example.spell-discount",
       "name": "Spell Magicka Discount",
-      "version": "1.0",
+      "version": "1.1",
       "author": "Viblivion",
       "category": "Gameplay",
       "summary": "Reduce the magicka needed to cast your spells. Adjust the discount from full cost to free casting.",
       "description": "Reduce the magicka needed to cast your spells. Adjust the discount from full cost to free casting.\n\nPlayer spells cost 50% less magicka by default. Adjust the discount or turn it off in F11.",
       "published": "2026-12-05",
-      "updated": "2026-12-05",
+      "updated": "2026-12-08",
       "icon": "art/spell-discount.png",
       "files": {
-        "windows-x64": {
-          "tag": "native-mods-1.0",
-          "asset": "spell-discount-1.0-windows-x64.zip",
-          "bytes": 6675,
-          "sha256": "52292c6cf744c3d9e386a33f96a603a9cb5f1263d100968b01d182ef5e434888"
+        "any": {
+          "tag": "luau-mods-1.1",
+          "asset": "spell-discount-1.1.zip",
+          "bytes": 2535,
+          "sha256": "93cbec0e381a184e3e7b985fb3ff2df7d686ae5329d1120292f014800defb535"
         }
       }
     }
