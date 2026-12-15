@@ -4,7 +4,7 @@ Watch rain and snow cross the road ahead, locate NPCs on a live map, and tune ga
 
 [Weather](#weather) · [NPC Atlas](#npc-atlas) · [Compatibility](#compatibility) · [Examples](#examples) · [Gameplay and navigation](#carry-capacity-and-navigation) · [Overlays](#actor-and-script-overlays)
 
-**[Browse releases](https://github.com/EchoEclipseWolf/viblivion-mods/releases)** · [Community catalog](https://echoeclipsewolf.github.io/viblivion-mods/catalog.json) · [Development feed](#development-feed)
+**[Browse releases](https://github.com/EchoEclipseWolf/viblivion-mods/releases)** · **[Tutorials](#tutorials)** · [Community catalog](https://echoeclipsewolf.github.io/viblivion-mods/catalog.json) · [Development feed](#development-feed)
 
 ## Install or update
 
@@ -100,6 +100,16 @@ Choose a discount from 0% to 100% in **F11 → Mods**. The cost in the Magic men
 *These examples of the overlays and spell costs were captured with the [original Windows builds](https://github.com/EchoEclipseWolf/viblivion-mods/releases/tag/native-mods-1.0).*
 
 [Download Actor Inspector, Script Activity and Spell Magicka Discount](https://github.com/EchoEclipseWolf/viblivion-mods/releases/tag/luau-mods-1.1)
+
+## Tutorials
+
+[**Browse all tutorials**](tutorials/README.md) · [Troubleshoot a reload or undo an edit](tutorials/troubleshoot-models.md)
+
+Edit a model while Viblivion stays open. Save the NIF, select your mod in **F11 → Mods**, click the circular arrow once and close F11 to see the change.
+
+| [1 · Set up a model workshop](tutorials/model-workshop.md) | [2 · Swap a vase for flowers](tutorials/swap-a-model.md) | [3 · Edit the shape live](tutorials/edit-a-model-live.md) |
+| --- | --- | --- |
+| ![The original ceramic vase](art/tutorials/vase-before-swap.png) | ![The same object now appears as a pot of flowers](art/tutorials/vase-flowers.png) | ![The ceramic vase with a wider body and lip](art/tutorials/vase-wide.png) |
 
 ## Development feed
 
