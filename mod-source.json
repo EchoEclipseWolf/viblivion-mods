@@ -9,8 +9,8 @@
       "category": "Graphics",
       "summary": "Rain falls in vertical trails and splashes where it lands. The shower extends ahead as you ride.",
       "description": "Rain falls in vertical trails and splashes where it lands. The shower extends ahead as you ride.\n\nAdjust Rain density, Fall speed and Maximum spawn height in F11. Version 1.1 adds tapered trails. Includes the raindrop texture.\n\nRequires the Luau runtime, scene particles, weather effects, settings 1.2 and mod page 1.2.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "banner": "art/world-rain-1.1.png",
       "files": {
         "any": {
@@ -29,8 +29,8 @@
       "category": "Graphics",
       "summary": "Snow falls around you and along the road ahead as you ride.",
       "description": "Snow falls around you and along the road ahead as you ride.\n\nVersion 1.2 doubles the default density and fall speed from 1.1. Use the sliders in F11 to adjust both, along with Maximum spawn height.\n\nRequires the Luau runtime, scene particles, weather effects, settings 1.2 and mod page 1.2.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "banner": "art/world-snow-1.2.png",
       "files": {
         "any": {
@@ -49,8 +49,8 @@
       "category": "Graphics",
       "summary": "Turn snowfall into a meteor shower, or keep the snow and watch meteors burst into sparks alongside it.",
       "description": "Turn snowfall into a meteor shower, or keep the snow and watch meteors burst into sparks alongside it.\n\nIn F11, set Snow interaction to Same Time to keep snow falling. Override replaces the snow. Yield lets another snow effect take priority.\n\nRequires the Luau runtime, scene particles, weather effects, settings 1.2 and mod page 1.2.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "banner": "art/fire-meteors-1.1.png",
       "files": {
         "any": {
@@ -69,8 +69,8 @@
       "category": "Utility",
       "summary": "View NPC locations, movement and profiles on a live browser map. Windows x64. Shares locations on your local network by default.",
       "description": "View NPC locations, movement and profiles on a live browser map. Windows x64. Shares locations on your local network by default.\n\nUse only on a trusted network. Anyone on that network can view your position and NPC data without a password. For local use only, set loopback = 1 under [server] in config.ini before launch.\n\nLoad a save, enable NPC Atlas and open http://127.0.0.1:8765/ on the game PC. Other devices can use the address in Logs. Disable the mod to stop sharing. Requires actors, actor details and geography 1.1.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "banner": "art/npc-atlas-1.1.png",
       "files": {
         "windows-x64": {
@@ -188,8 +188,8 @@
       "category": "Compatibility",
       "summary": "Reads OBME v1 spell records and handles supported effect scripts, including those used by Av Latta Magicka.",
       "description": "Reads OBME v1 spell records and handles supported effect scripts, including those used by Av Latta Magicka.\n\nSupports effect overrides, scripted handlers and extended Dispel. Requires Viblivion actions 1.3. Install AddActorValues for plugins that use its tokens. Restart after installing. Original plugins and game data are separate.\n\nRequires a build with Luau script commands and ESP readers. Install only the components your plugins need.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "banner": "art/obme-0.5.png",
       "files": {
         "any": {
@@ -208,8 +208,8 @@
       "category": "Compatibility",
       "summary": "Lets compatible plugins define custom actor values, such as petrification resistance, and save their modifiers.",
       "description": "Lets compatible plugins define custom actor values, such as petrification resistance, and save their modifiers.\n\nSupports numeric codes and token forms. The addon preserves original DLL save data separately and does not import its values. Install the required ESP separately and restart after installing.\n\nRequires a build with Luau script commands and ESP readers. Install only the components your plugins need.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "banner": "art/add-actor-values-1.1.png",
       "files": {
         "any": {
@@ -228,8 +228,8 @@
       "category": "Compatibility",
       "summary": "Lets compatible scripts read and change menu controls. Includes GetSkillForm for extended skills.",
       "description": "Lets compatible scripts read and change menu controls. Includes GetSkillForm for extended skills.\n\nIncludes a subset of MenuQue v16b commands. Extended skills also need AddActorValues. LINK supplies its own menus and requires a separate installation. Restart after installing.\n\nRequires a build with Luau script commands and ESP readers. Install only the components your plugins need.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "banner": "art/menuque-0.2.png",
       "files": {
         "any": {
@@ -248,8 +248,8 @@
       "category": "Compatibility",
       "summary": "Recognizes alternate master names and baked MergedLOD placements and reports editor diagnostics.",
       "description": "Recognizes alternate master names and baked MergedLOD placements and reports editor diagnostics.\n\nApplies startup rules for Oblivion.esm and OblivionSE.esm, MergedLOD.esm and supported CSE diagnostics. Check whether your game already includes this package. Keep one active copy and restart after installing.\n\nRequires a build with Luau script commands and ESP readers. Install only the components your plugins need.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "banner": "art/file-compat-1.0.png",
       "files": {
         "any": {
@@ -268,8 +268,8 @@
       "category": "Examples",
       "summary": "Windows x64 example that shares a world entry count and player reference with other mods.",
       "description": "Windows x64 example that shares a world entry count and player reference with other mods.\n\nInstall this first for World Notebook and the C++ Combat Journal, then restart the game. It supplies example.world 1.1. The Luau Combat Journal works independently.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "banner": "art/framework-1.2.png",
       "files": {
         "windows-x64": {
@@ -288,8 +288,8 @@
       "category": "Examples",
       "summary": "Luau example with a journal name, a visit counter and an adjustable progress bar. Requires World Framework.",
       "description": "Luau example with a journal name, a visit counter and an adjustable progress bar. Requires World Framework.\n\nInstall World Framework first and restart the game. Its published build is for Windows x64. Open the notebook in F11, choose a visit goal and select Record a visit to advance the bar.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "banner": "art/world-notebook-1.0.png",
       "files": {
         "any": {
@@ -308,8 +308,8 @@
       "category": "Examples",
       "summary": "Windows x64 example that logs world entries and damage events. Requires World Framework.",
       "description": "Windows x64 example that logs world entries and damage events. Requires World Framework.\n\nInstall World Framework first and restart. Open the journal in F11 and check Logs for the visit count, actor and damage amount. Log health damage toggles the damage entries.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "banner": "art/journal-1.0.png",
       "files": {
         "windows-x64": {
@@ -328,8 +328,8 @@
       "category": "Examples",
       "summary": "Standalone Luau example that saves a visit count and logs actor health and location.",
       "description": "Standalone Luau example that saves a visit count and logs actor health and location.\n\nWorks without World Framework. Load a save and open Logs in the Mods tab. Turn Log health damage on or off to control the damage entries.",
-      "published": "2026-12-14",
-      "updated": "2026-12-14",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
       "banner": "art/combat-journal-1.0.png",
       "files": {
         "any": {
