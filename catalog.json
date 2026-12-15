@@ -5,11 +5,23 @@
       "repo": "EchoEclipseWolf/viblivion-mods",
       "ref": "main",
       "ids": [
+        "weather.world-rain",
+        "weather.world-snow",
+        "weather.fire-meteors",
+        "npc-atlas",
         "example.strength-capacity",
         "tools.path-grid-viewer",
         "tools.actor-inspector",
         "tools.script-activity",
-        "example.spell-discount"
+        "example.spell-discount",
+        "obme",
+        "add-actor-values",
+        "menuque",
+        "file-compat",
+        "example.world-framework",
+        "example.world-notebook",
+        "example.journal",
+        "example.script-journal"
       ]
     }
   ]

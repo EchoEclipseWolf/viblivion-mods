@@ -1,6 +1,8 @@
 # Viblivion Mods
 
-Change how much you can carry, spend less magicka, or see what NPCs and scripts are doing while you play.
+Watch rain and snow cross the road ahead, locate NPCs on a live map, and tune gameplay from the Mods tab. The community catalog includes compatibility packages and a separate **Examples** category for learning how mods work.
+
+[Weather](#weather) · [NPC Atlas](#npc-atlas) · [Compatibility](#compatibility) · [Examples](#examples) · [Gameplay and navigation](#carry-capacity-and-navigation) · [Overlays](#actor-and-script-overlays)
 
 **[Browse releases](https://github.com/EchoEclipseWolf/viblivion-mods/releases)** · [Community catalog](https://echoeclipsewolf.github.io/viblivion-mods/catalog.json) · [Development feed](#development-feed)
 
@@ -11,6 +13,65 @@ Change how much you can carry, spend less magicka, or see what NPCs and scripts 
 3. If an update is missing, open **Repositories → Refresh catalog**.
 
 For a manual install, download the individual mod ZIP from its release. Extract it into its own folder under `native-mods` beside the game executable. For example, the manifest for Actor Inspector belongs at `native-mods/actor-inspector/mod.ini`.
+
+## Weather
+
+| **World-space Rain 1.1** | **World-space Snow 1.2** | **Fire Meteors 1.1** |
+| --- | --- | --- |
+| ![Rain streaks fall across a mountain road beneath dark clouds](art/world-rain-1.1.png) | ![Snowflakes at different distances on the mountain road](art/world-snow-1.2.png) | ![A glowing meteor falls through the snow while sparks rise from an impact](art/fire-meteors-1.1.png) |
+| Rain falls in vertical trails and splashes where it lands. The shower extends ahead as you ride. | Snow falls around you and along the road ahead as you ride. | Turn snowfall into a meteor shower, or keep the snow and watch meteors burst into sparks alongside it. |
+
+To see snow and meteors together, choose **Fire Meteors → Snow interaction → Same Time**. Tune the density and fall speed of rain and snow separately.
+
+[Download the weather mods](https://github.com/EchoEclipseWolf/viblivion-mods/releases/tag/weather-2026-12-14)
+
+## NPC Atlas
+
+**Version 1.1 · Windows x64**
+
+Search a live map of Cyrodiil for NPCs. Select a marker to see that character’s location, level and activity. Enable **F11 → Mods → NPC Atlas** and open `http://127.0.0.1:8765/` on the game computer.
+
+**Network visibility** — Other devices on your local network can see your position and NPC data without a password by default. Use a trusted network or set `loopback = 1` under `[server]` in the package’s `config.ini` before launch.
+
+![A search on the Cyrodiil map selects an innkeeper and displays his location, activity and attributes](art/npc-atlas-1.1.png)
+
+[Download NPC Atlas and read the setup guide](https://github.com/EchoEclipseWolf/viblivion-mods/releases/tag/npc-atlas-1.1)
+
+## Compatibility
+
+Install only the packages your plugins need, then restart Viblivion. These Luau packages require a build with script commands and ESP readers. Install the original plugins separately.
+
+| **Oblivion Magic Extender 0.5** | **AddActorValues 1.1** |
+| --- | --- |
+| ![OBME reads two Longstride base costs of 0.10 and 0.05 in Av Latta Magicka](art/obme-0.5.png) | ![A saved resistance value rises from zero to 100 and returns to zero after the ability is removed](art/add-actor-values-1.1.png) |
+| Reads OBME v1 spell records and handles supported effect scripts, including those used by Av Latta Magicka. | Lets compatible plugins define custom actor values, such as petrification resistance, and save their modifiers. |
+
+| **MenuQue 0.2** | **File and Editor Compatibility 1.0** |
+| --- | --- |
+| ![The Av Latta Magicka settings page in LINK, with Total Magicka at the top](art/menuque-0.2.png) | ![Startup rules for alternate masters, baked terrain and CSE diagnostics](art/file-compat-1.0.png) |
+| Lets compatible scripts read and change menu controls. Includes GetSkillForm for extended skills. | Recognizes alternate master names and baked MergedLOD placements and reports editor diagnostics. |
+
+The charts show results from Av Latta Magicka 1.26.2. The menu screenshot shows its settings in LINK. MenuQue includes the newer `GetSkillForm` command. Extended skills also require AddActorValues.
+
+[Download the four compatibility packages](https://github.com/EchoEclipseWolf/viblivion-mods/releases/tag/compatibility-2026-12-14)
+
+## Examples
+
+Choose **F11 → Mods → Online mods → Category → Examples** to find these learning projects. For a standalone sample, try **Luau Combat Journal**. For World Notebook or the C++ journal, install **World Framework** first and restart the game. The published framework is for Windows x64.
+
+| **World Framework 1.2** | **World Notebook 1.0** |
+| --- | --- |
+| ![World Framework provides the entry count for World Notebook and the player reference for the C++ journal](art/framework-1.2.png) | ![The World Notebook page shows two recorded visits toward a goal of five](art/world-notebook-1.0.png) |
+| Windows x64 example that shares a world entry count and player reference with other mods. | Luau example with a journal name, a visit counter and an adjustable progress bar. Requires World Framework. |
+
+| **Combat Journal (C++) 1.0** | **Luau Combat Journal 1.0** |
+| --- | --- |
+| ![C++ journal output from a test save with one visit and a player health value of 70](art/journal-1.0.png) | ![Luau journal output records a game load, one world visit and the player cell](art/combat-journal-1.0.png) |
+| Windows x64 example that logs world entries and damage events. Requires World Framework. | Standalone Luau example that saves a visit count and logs actor health and location. |
+
+Open **Logs** to compare the journals. The panels above show data from the same test save. Each journal tracks its own visits.
+
+[Download the four SDK examples](https://github.com/EchoEclipseWolf/viblivion-mods/releases/tag/examples-2026-12-14)
 
 ## Carry capacity and navigation
 
