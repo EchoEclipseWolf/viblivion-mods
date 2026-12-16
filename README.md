@@ -29,6 +29,8 @@ To see snow and meteors together, choose **Fire Meteors → Snow interaction →
 
 Gusts sweep powder across the road. At Bruma’s gate, flakes catch the wind again as they clear the rock. They still swirl along the taller city wall.
 
+**[Watch Blizzard’s Wind paths (22 seconds, MP4)](https://echoeclipsewolf.github.io/viblivion-mods/art/world-snow-blizzard-2.1-wind-paths.mp4)**
+
 ![At the Bruma gate, flakes collect in a column above the rock in 2.0 on the left and clear its edge in 2.1 on the right](art/world-snow-blizzard-2.1-bruma.png)
 
 Install **World-Space-Snow Blizzard** in **F11 → Mods → Online mods**. To keep regular snowfall, leave **World-space Snow** on **Override** and **Blizzard** on **Same Time**. Try **Blizzard view → Wind paths** to see the gusts, then switch back to **Snow**.
