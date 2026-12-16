@@ -25,6 +25,18 @@ To see snow and meteors together, choose **Fire Meteors → Snow interaction →
 
 [Download the weather mods](https://github.com/EchoEclipseWolf/viblivion-mods/releases/tag/weather-2026-12-14)
 
+### World-Space-Snow Blizzard 2.1
+
+Gusts sweep powder across the road. At Bruma’s gate, flakes catch the wind again as they clear the rock. They still swirl along the taller city wall.
+
+![At the Bruma gate, flakes collect in a column above the rock in 2.0 on the left and clear its edge in 2.1 on the right](art/world-snow-blizzard-2.1-bruma.png)
+
+Install **World-Space-Snow Blizzard** in **F11 → Mods → Online mods**. To keep regular snowfall, leave **World-space Snow** on **Override** and **Blizzard** on **Same Time**. Try **Blizzard view → Wind paths** to see the gusts, then switch back to **Snow**.
+
+Classic runs automatically if GPU support is unavailable. The GPU changes shown above require a matching game build with scene particles 1.1. Restart once after updating the game.
+
+[Download Blizzard 2.1](https://github.com/EchoEclipseWolf/viblivion-mods/releases/download/world-snow-blizzard-2.1/world-snow-blizzard-2.1.zip) · [Renderer requirements and controls](https://github.com/EchoEclipseWolf/viblivion-mods/releases/tag/world-snow-blizzard-2.1)
+
 ## NPC Atlas
 
 **Version 1.1 · Windows x64**

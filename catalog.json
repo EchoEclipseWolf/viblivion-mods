@@ -7,6 +7,7 @@
       "ids": [
         "weather.world-rain",
         "weather.world-snow",
+        "weather.world-snow-blizzard",
         "weather.fire-meteors",
         "npc-atlas",
         "example.strength-capacity",

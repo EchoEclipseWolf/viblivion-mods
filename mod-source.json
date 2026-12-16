@@ -42,6 +42,26 @@
       }
     },
     {
+      "id": "weather.world-snow-blizzard",
+      "name": "World-Space-Snow Blizzard",
+      "version": "2.1",
+      "author": "Viblivion",
+      "category": "Graphics",
+      "summary": "Gusts sweep powder across the road. Flakes drift over low rocks and swirl against tall walls.",
+      "description": "Gusts sweep powder across the road. Flakes drift over low rocks and swirl against tall walls.\n\n## Try it in snow\n- Enable Blizzard and head outside during snowfall. Wind speed and Gust strength control the drift. Ground powder changes the loose snow near your feet.\n- Set Blizzard view to Wind paths to see the gusts. Blue trails are slowest and gold trails are fastest. Choose Snow to hide the trails.\n- World-space Snow is optional. To use both, leave that mod on Override and Blizzard on Same Time.\n\n## Renderer support\nClassic runs automatically on compatible builds without GPU support. Requires Luau 1.0, effects 1.0, scene particles 1.0, settings 1.2 and mod page 1.2.\n\nGPU mode needs scene particles 1.1. For the new 2.1 GPU behavior at walls and ledges, use a matching game build and restart once after updating the game. This package includes the mod only.",
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "banner": "art/world-snow-blizzard-2.1-wind.png",
+      "files": {
+        "any": {
+          "tag": "world-snow-blizzard-2.1",
+          "asset": "world-snow-blizzard-2.1.zip",
+          "bytes": 17665,
+          "sha256": "54d7e898a7cc59508bfab4c7e885c5f12d329227a5660bdcb23b2b53fd216b21"
+        }
+      }
+    },
+    {
       "id": "weather.fire-meteors",
       "name": "Fire Meteors",
       "version": "1.1",
