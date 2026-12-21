@@ -2,7 +2,7 @@
 
 Watch rain and snow cross the road ahead, locate NPCs on a live map, and tune gameplay from the Mods tab. The community catalog includes compatibility packages and a separate **Examples** category for learning how mods work.
 
-[Weather](#weather) · [NPC Atlas](#npc-atlas) · [Compatibility](#compatibility) · [Examples](#examples) · [Gameplay and navigation](#carry-capacity-and-navigation) · [Overlays](#actor-and-script-overlays)
+[Harvesting and travel](#harvesting-and-travel) · [Weather](#weather) · [NPC Atlas](#npc-atlas) · [Compatibility](#compatibility) · [Examples](#examples) · [Gameplay and navigation](#carry-capacity-and-navigation) · [Overlays](#actor-and-script-overlays)
 
 **[Browse releases](https://github.com/EchoEclipseWolf/viblivion-mods/releases)** · **[Tutorials](#tutorials)** · [Community catalog](https://echoeclipsewolf.github.io/viblivion-mods/catalog.json) · [Development feed](#development-feed)
 
@@ -13,6 +13,34 @@ Watch rain and snow cross the road ahead, locate NPCs on a live map, and tune ga
 3. If an update is missing, open **Repositories → Refresh catalog**.
 
 For a manual install, download the individual mod ZIP from its release. Extract it into its own folder under `native-mods` beside the game executable. For example, the manifest for Actor Inspector belongs at `native-mods/actor-inspector/mod.ini`.
+
+## Harvesting and travel
+
+### Area Harvest 1.3
+
+Pick one plant to harvest a chain of nearby plants. Green means you got an ingredient. Red means the plant yielded nothing.
+
+Each glow lasts three seconds. In F11, adjust **Distance between plants** to control how far the chain can reach from each plant. Version 1.3 expands the range to 50–1,000 units in steps of 25. The default is 150.
+
+Requires a Viblivion build with Luau 1.0, actions 1.4 and world 1.1, settings 1.2 and mod-page 1.2.
+
+![Area Harvest 1.2 showing red and green plant highlights in the Imperial City Market District](art/area-harvest-1.2.png)
+
+*The screenshot shows the highlights in Area Harvest 1.2.*
+
+[Download Area Harvest 1.3](https://github.com/EchoEclipseWolf/viblivion-mods/releases/download/gameplay-2026-12-21/area-harvest-1.3.zip)
+
+### Hero's Path 1.2
+
+Replay your travels across Cyrodiil and its cities. Version 1.2 shows the places you knew and your quest targets at the time, with a flash when you arrive by magic.
+
+Open the world map and choose **Play**. Drag the red bar to jump to a moment in the trip. On an Xbox controller, click the left stick to toggle the trail and press Y to play or pause. F11 lets you adjust trail width and opacity. Hiding the trail keeps recording on.
+
+Requires a Viblivion build with Luau 1.0, world-map 1.2, settings 1.2 and mod-page 1.2.
+
+![Hero's Path 1.2 replaying a magical arrival in the Imperial City on the world map](art/heros-path-1.2-arrival.png)
+
+[Download Hero's Path 1.2](https://github.com/EchoEclipseWolf/viblivion-mods/releases/download/gameplay-2026-12-21/heros-path-1.2.zip)
 
 ## Weather
 

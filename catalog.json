@@ -5,6 +5,8 @@
       "repo": "EchoEclipseWolf/viblivion-mods",
       "ref": "main",
       "ids": [
+        "gameplay.area-harvest",
+        "gameplay.heros-path",
         "weather.world-rain",
         "weather.world-snow",
         "weather.world-snow-blizzard",
